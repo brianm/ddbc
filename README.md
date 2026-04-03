@@ -4,6 +4,15 @@ CLI tool to access D&D Beyond character data as JSON, designed for LLM consumpti
 
 ## Install
 
+### Homebrew (macOS Apple Silicon)
+
+```bash
+brew tap brianm/tools
+brew install ddbc
+```
+
+### From source
+
 ```bash
 uv sync
 uv run playwright install chromium

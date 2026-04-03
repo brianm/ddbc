@@ -10,7 +10,14 @@
       "Bash(jj log:*)",
       "Bash(jj diff:*)",
       "Bash(jj describe:*)",
-      "Bash(jj new:*)"
+      "Bash(jj new:*)",
+      "Bash(jj tag:*)",
+      "Bash(jj bookmark:*)",
+      "Bash(git push:*)",
+      "Bash(curl -sL https://github.com/brianm/ddbc/archive/refs/tags/0.1.0.tar.gz)",
+      "Bash(shasum -a 256)",
+      "Bash(curl -sL https://github.com/brianm/ddbc/archive/refs/tags/v0.1.0.tar.gz)",
+      "Bash(uvx:*)"
     ]
   }
 }
