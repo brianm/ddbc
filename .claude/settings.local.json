@@ -6,7 +6,11 @@
       "Bash(uv run:*)",
       "Bash(mkdir -p ~/.config/ddbc)",
       "Bash(cp ~/.config/dndbyd/session.json ~/.config/ddbc/session.json)",
-      "Bash(jj git:*)"
+      "Bash(jj git:*)",
+      "Bash(jj log:*)",
+      "Bash(jj diff:*)",
+      "Bash(jj describe:*)",
+      "Bash(jj new:*)"
     ]
   }
 }
