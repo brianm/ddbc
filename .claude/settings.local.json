@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(uv sync:*)",
+      "Bash(uv run:*)",
+      "Bash(mkdir -p ~/.config/ddbc)",
+      "Bash(cp ~/.config/dndbyd/session.json ~/.config/ddbc/session.json)",
+      "Bash(jj git:*)"
+    ]
+  }
+}
